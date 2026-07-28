@@ -1,0 +1,16 @@
+# Personal profile — copy profile.example.md to profile.md and edit
+profile.md
+
+# Job-search state and output. These are personal records of who you have
+# applied to; they belong on your machine, not in the repo.
+job-search/
+seen-jobs.jsonl
+*-report.md
+!examples/*.md
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
