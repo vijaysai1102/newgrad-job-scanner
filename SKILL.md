@@ -110,7 +110,7 @@ Return **up to 20** of the best matching jobs, sorted from newest to oldest.
 Copy this checklist into a todo list and work through it:
 
 ```
-- [ ] 1. Confirm today's date and read the seen-jobs store stats
+- [ ] 1. Confirm today's date, read profile.md, and read the seen-jobs store stats
 - [ ] 2. Run scripts/job_scan.py (24h -> 48h -> 72h escalation, dedupe included)
 - [ ] 3. Search broadly only if the scan came up short of 20
 - [ ] 4. Screen candidates against the filters
@@ -121,7 +121,14 @@ Copy this checklist into a todo list and work through it:
 
 ### 1. Set up
 
-Use today's real date from the environment for all freshness math; never assume. Then:
+Use today's real date from the environment for all freshness math; never assume.
+
+Read [profile.md](profile.md) now. It defines the degree, work-authorization status, seniority
+target, experience range, and location constraints that make a posting a match, and its
+work-authorization section lists the hard drops. Do not screen anything before reading it. If the
+file is missing, copy `profile.example.md` to `profile.md` and ask the user to fill it in.
+
+Then:
 
 ```bash
 python "<skill-dir>/scripts/seen_jobs.py" stats
